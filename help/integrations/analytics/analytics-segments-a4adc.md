@@ -37,4 +37,4 @@ ht-degree: 0%
 
 Scopri come utilizzare le dimensioni di Adobe Advertising per creare segmenti per migliorare la generazione di rapporti e analisi.
 
->[!VIDEO](https://video.tv.adobe.com/v/33916)
+>[!VIDEO](https://video.tv.adobe.com/v/3506463?captions=ita)

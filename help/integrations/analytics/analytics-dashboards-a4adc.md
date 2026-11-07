@@ -34,4 +34,4 @@ ht-degree: 0%
 
 Scopri le tecniche per creare un dashboard di Adobe Advertising per il monitoraggio delle campagne live.
 
->[!VIDEO](https://video.tv.adobe.com/v/33922)
+>[!VIDEO](https://video.tv.adobe.com/v/3506512?captions=ita)

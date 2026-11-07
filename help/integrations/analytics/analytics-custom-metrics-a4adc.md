@@ -34,4 +34,4 @@ ht-degree: 0%
 
 Identifica le metriche personalizzate da creare quando utilizzi dati di Adobe Advertising in Adobe Analytics.
 
->[!VIDEO](https://video.tv.adobe.com/v/33919)
+>[!VIDEO](https://video.tv.adobe.com/v/3506491?captions=ita)

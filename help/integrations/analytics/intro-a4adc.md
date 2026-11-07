@@ -32,4 +32,4 @@ ht-degree: 0%
 
 Comprendi i vantaggi dell’integrazione tra Adobe Advertising e Adobe Analytics, inclusi i problemi dei clienti che risolve.
 
->[!VIDEO](https://video.tv.adobe.com/v/33491)
+>[!VIDEO](https://video.tv.adobe.com/v/3506554?captions=ita)

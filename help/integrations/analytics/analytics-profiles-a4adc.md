@@ -37,4 +37,4 @@ ht-degree: 0%
 
 Scopri come utilizzare Adobe Analytics per creare pool di retargeting dei siti per il remarketing Adobe Advertising.
 
->[!VIDEO](https://video.tv.adobe.com/v/33503)
+>[!VIDEO](https://video.tv.adobe.com/v/3506672?captions=ita)
