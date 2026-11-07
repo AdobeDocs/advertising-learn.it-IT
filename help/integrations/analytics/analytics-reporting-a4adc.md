@@ -37,4 +37,4 @@ ht-degree: 0%
 
 Comprendere l&#39;integrazione dei dati di immissione view-through e click-through di Adobe Advertising con Adobe Analytics [!DNL Marketing Channels].
 
->[!VIDEO](https://video.tv.adobe.com/v/33502)
+>[!VIDEO](https://video.tv.adobe.com/v/3506650?captions=ita)

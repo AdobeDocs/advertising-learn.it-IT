@@ -37,4 +37,4 @@ ht-degree: 0%
 
 Scopri come utilizzare Adobe Analytics per prepararti al lancio di una campagna paid media di Adobe Advertising.
 
->[!VIDEO](https://video.tv.adobe.com/v/33501)
+>[!VIDEO](https://video.tv.adobe.com/v/3506454?captions=ita)

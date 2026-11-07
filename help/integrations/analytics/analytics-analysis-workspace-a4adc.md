@@ -35,4 +35,4 @@ ht-degree: 0%
 
 Informazioni su come utilizzare i dati di Adobe Advertising per creare report visivi in Adobe Analytics [!DNL Analysis Workspace].
 
->[!VIDEO](https://video.tv.adobe.com/v/33492)
+>[!VIDEO](https://video.tv.adobe.com/v/3506690?captions=ita)

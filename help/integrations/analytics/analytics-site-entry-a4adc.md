@@ -37,4 +37,4 @@ ht-degree: 0%
 
 Scopri come creare un rapporto sulle visite al sito Adobe Advertising per monitorare il giorno della settimana, l’ora del giorno, il browser e le influenze geografiche.
 
->[!VIDEO](https://video.tv.adobe.com/v/33921)
+>[!VIDEO](https://video.tv.adobe.com/v/3506582?captions=ita)
